@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: black;
+            box-sizing: border-box;
+        }
+        .yijihezi{
+            margin: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+         .yijiliebiao>li{
+            margin-bottom: 10px;
+            background-color: #aaa;
+            width: 120px;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+            position: relative;
+        }
+        .yijiliebiao>li:hover{
+            background-color: #888;
+        }
+        .erjihezi{
+            position: absolute;
+            top: -20px;
+            left: 135px;
+            width: 130px;
+            background-color: #aaa;
+            border-radius: 5px;
+            display: none;
+            padding: 10px 0;
+        }
+        .erjiliebiao{
+            padding: 0px;
+        }
+        .erjiliebiao li{
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 12px;
+        }
+        .yijiliebiao>li:hover>.erjihezi{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+        <div class="yijihezi">
+        <ul class="yijiliebiao">
+            <li>
+                <a href="#">现制茶</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">奈雪的茶</a></li>
+                        <li><a href="#">茶颜悦色</a></li>
+                        <li><a href="#">蜜雪冰城</a></li>
+                        <li><a href="#">沪上阿姨</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="#">即饮茶</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">元气森林</a></li>
+                        <li><a href="#">统一茶叶</a></li>
+                        <li><a href="#">农夫山泉</a></li>
+                        <li><a href="#">康师傅</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li><a href="#">原叶茶</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">CHALI查理</a></li>
+                        <li><a href="#">他山集</a></li>
+                        <li><a href="#">Lipton</a></li>
+                        <li><a href="#">茶小空</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
